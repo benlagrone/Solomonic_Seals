@@ -1,0 +1,38 @@
+{
+  "contracts": [
+    {
+      "id": "contract-001",
+      "name": "Clock Hierachy Contract",
+      "description": "Defines the hierarchical structure of the solomonic clock",
+      "normative_requirements": [
+        {
+          "id": "req-001",
+          "category": "structure",
+          "text": "The clock must have a hierarchical structure with 12 levels"
+        },
+        {
+          "id": "req-002",
+          "category": "structure",
+          "text": "Each level must contain exactly 10 nodes"
+        }
+      ]
+    },
+    {
+      "id": "contract-002",
+      "name": "Clock Consumption Contract",
+      "description": "Defines how the clock consumes resources",
+      "normative_requirements": [
+        {
+          "id": "req-003",
+          "category": "resource",
+          "text": "The clock must consume 1 unit of energy per cycle"
+        },
+        {
+          "id": "req-004",
+          "category": "resource",
+          "text": "The clock must have a minimum energy threshold of 5 units"
+        }
+      ]
+    }
+  ]
+}
