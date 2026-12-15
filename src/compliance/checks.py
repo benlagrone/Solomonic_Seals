@@ -40,6 +40,23 @@ class ClockComplianceCheck(ComplianceCheck):
 
     def validate(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Validate clock data structure."""
+        # Input validation
+        if data is None:
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data cannot be None"],
+                "warnings": []
+            }
+
+        if not isinstance(data, dict):
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data must be a dictionary"],
+                "warnings": []
+            }
+
         result = {
             "check": self.name,
             "passed": True,
@@ -99,6 +116,23 @@ class DataIntegrityCheck(ComplianceCheck):
 
     def validate(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Validate data integrity."""
+        # Input validation
+        if data is None:
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data cannot be None"],
+                "warnings": []
+            }
+
+        if not isinstance(data, dict):
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data must be a dictionary"],
+                "warnings": []
+            }
+
         result = {
             "check": self.name,
             "passed": True,
@@ -135,6 +169,23 @@ class SecurityComplianceCheck(ComplianceCheck):
 
     def validate(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Validate security compliance."""
+        # Input validation
+        if data is None:
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data cannot be None"],
+                "warnings": []
+            }
+
+        if not isinstance(data, dict):
+            return {
+                "check": self.name,
+                "passed": False,
+                "errors": ["Data must be a dictionary"],
+                "warnings": []
+            }
+
         result = {
             "check": self.name,
             "passed": True,
